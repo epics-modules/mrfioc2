@@ -506,6 +506,40 @@ file "evrdcpulser.template"
 {23, "\$(P)", "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
 }
 
+file "evrpulsertrain.db"
+{pattern
+{PID, PN, OBJ}
+{0,  "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{1,  "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{2,  "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{3,  "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{4,  "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{5,  "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{6,  "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{7,  "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{8,  "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{9,  "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{10, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{11, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{12, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{13, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{14, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{15, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{16, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{17, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{18, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{19, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{20, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{21, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{22, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{23, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+# gate generators
+{28, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{29, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{30, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+{31, "\$(P)DlyGen$(PID)", "$(EVR):Pul$(PID)"}
+}
+
 file "evrin.db"
 {pattern
 {IN, OBJ, DESC}

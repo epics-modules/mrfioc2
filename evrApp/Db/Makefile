@@ -10,6 +10,7 @@ DB += evrin.db
 DB += evrscale.db
 DB += evrpulser.db
 DB += evrpulsermap.db
+DB += evrpulsertrain.db
 DB += evrcml.db
 DB += evrcmlgun.db
 DB += evrcmlextra.db
