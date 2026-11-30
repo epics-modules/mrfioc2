@@ -37,6 +37,7 @@ The canonical version of this page is @url http://epics-modules.github.io/mrfioc
 
 - Event Generators
  - VME-EVG-230
+ - VME-EVM-300
  - PXI-EVG-220
  - PXI-EVG-230
  - cPCI-EVG-300
@@ -45,12 +46,15 @@ The canonical version of this page is @url http://epics-modules.github.io/mrfioc
 - Event Receivers
  - VME-EVR-230RF
  - VME-EVR-230 (non-RF)
+ - VME-EVR-300
  - PMC-EVR-230
  - cPCI-EVR-230
  - cPCI-EVRTG-300
  - cPCI-EVR-300
  - PCIe-EVR-300DC
+ - PCIe-EVR-300DCS
  - mTCA-EVR-300
+ - mTCA-EVR-300RF
  - FRIB EVR (not MRF product)
 
 @section doc Documentation
