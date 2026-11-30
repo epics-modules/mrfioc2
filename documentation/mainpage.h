@@ -12,25 +12,25 @@
 A driver for VME and PCI cards from Micro Research Finland for
 event timing systems.
 
-@url http://www.mrf.fi/
+http://www.mrf.fi/
 
 @section whereis Source
 
-Releases can be found at @url https://github.com/epics-modules/mrfioc2/releases
+Releases can be found at https://github.com/epics-modules/mrfioc2/releases
 
 This module is versioned with Git and can be viewed at
-@url https://github.com/epics-modules/mrfioc2/
+https://github.com/epics-modules/mrfioc2/
 
 Or checked out with
 
 git clone https://github.com/epics-modules/mrfioc2.git
 
-The canonical version of this page is @url http://epics-modules.github.io/mrfioc2
+The canonical version of this page is http://epics-modules.github.io/mrfioc2
 
 @subsection requires Requires
 
-- epics-base @url https://github.com/epics-base/epics-base >= 3.15.1,
-- devLib2 @url https://github.com/epics-modules/devlib2 >= 2.8.
+- epics-base https://github.com/epics-base/epics-base >= 3.15.1,
+- devLib2 https://github.com/epics-modules/devlib2 >= 2.8.
 - RTEMS >= 4.9.x, vxWorks >=6.7, or Linux >= 2.6.26.
 
 @section hardware Supported Hardware
