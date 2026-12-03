@@ -41,5 +41,5 @@ record(printf, "$(EN)Code-Lock_") {
   field(DISP, "1")
   field(FMT, "@OBJ=$(OBJ),Code=%u")
   field(INP0, "$(EN)Code-SP CPP")
-  field(OUT, "$(EN)-SP.OUT CP")
+  field(OUT, "$(EN)-SP.OUT CA")
 }
