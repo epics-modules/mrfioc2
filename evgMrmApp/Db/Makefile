@@ -24,6 +24,7 @@ DB += evgMxc.db
 DB += evgDbus.db
 DB += evgAcTrig.db
 DB += evgInput.db
+DB += evgInputCommon.db
 DB += evgOutput.db
 DB += evgSoftSeq.template
 DB += evm-fct-shutter.template
