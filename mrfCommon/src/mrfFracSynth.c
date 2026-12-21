@@ -162,14 +162,14 @@
  * Set up a bitmask for each field
  */
 
-#define CONTROL_MDIV_MASK        (((1 << CONTROL_MDIV_BITS)     - 1) << CONTROL_MDIV_SHIFT)
-#define CONTROL_NDIV_MASK        (((1 << CONTROL_NDIV_BITS)     - 1) << CONTROL_NDIV_SHIFT)
-#define CONTROL_POSTDIV_MASK     (((1 << CONTROL_POSTDIV_BITS)  - 1) << CONTROL_POSTDIV_SHIFT)
-#define CONTROL_MFG_MASK         (((1 << CONTROL_MFG_BITS)      - 1) << CONTROL_MFG_SHIFT)
-#define CONTROL_P_MASK           (((1 << CONTROL_P_BITS)        - 1) << CONTROL_P_SHIFT)
-#define CONTROL_QPM1_MASK        (((1 << CONTROL_QPM1_BITS)     - 1) << CONTROL_QPM1_SHIFT)
-#define CONTROL_QP_MASK          (((1 << CONTROL_QP_BITS)       - 1) << CONTROL_QP_SHIFT)
-#define CONTROL_PREAMBLE_MASK    (((1 << CONTROL_PREAMBLE_BITS) - 1) << CONTROL_PREAMBLE_SHIFT)
+#define CONTROL_MDIV_MASK        (((1u << CONTROL_MDIV_BITS)     - 1u) << CONTROL_MDIV_SHIFT)
+#define CONTROL_NDIV_MASK        (((1u << CONTROL_NDIV_BITS)     - 1u) << CONTROL_NDIV_SHIFT)
+#define CONTROL_POSTDIV_MASK     (((1u << CONTROL_POSTDIV_BITS)  - 1u) << CONTROL_POSTDIV_SHIFT)
+#define CONTROL_MFG_MASK         (((1u << CONTROL_MFG_BITS)      - 1u) << CONTROL_MFG_SHIFT)
+#define CONTROL_P_MASK           (((1u << CONTROL_P_BITS)        - 1u) << CONTROL_P_SHIFT)
+#define CONTROL_QPM1_MASK        (((1u << CONTROL_QPM1_BITS)     - 1u) << CONTROL_QPM1_SHIFT)
+#define CONTROL_QP_MASK          (((1u << CONTROL_QP_BITS)       - 1u) << CONTROL_QP_SHIFT)
+#define CONTROL_PREAMBLE_MASK    (((1u << CONTROL_PREAMBLE_BITS) - 1u) << CONTROL_PREAMBLE_SHIFT)
 
 /*---------------------
  * Define the field values for the correction factor components
