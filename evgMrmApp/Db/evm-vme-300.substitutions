@@ -94,11 +94,11 @@ file "evgMxc.db"
 
 file "evgOutput.db"
 {pattern
-{P, OBJ}
-{"\$(P)OutFront0", "$(EVG):FrontOut0"}
-{"\$(P)OutFront1", "$(EVG):FrontOut1"}
-{"\$(P)OutFront2", "$(EVG):FrontOut2"}
-{"\$(P)OutFront3", "$(EVG):FrontOut3"}
+{P, OBJ, DEFAULT}
+{"\$(P)OutFront0", "$(EVG):FrontOut0", 10}
+{"\$(P)OutFront1", "$(EVG):FrontOut1", 10}
+{"\$(P)OutFront2", "$(EVG):FrontOut2", 10}
+{"\$(P)OutFront3", "$(EVG):FrontOut3", 10}
 }
 
 file "mrmSoftSeq.template"

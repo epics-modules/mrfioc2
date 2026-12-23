@@ -46,11 +46,11 @@ pattern { P, OBJ, SYS, D }
 }
 
 file evgOutput.db {
-pattern { P, OBJ }
-{ "$(SYS){$(D)-Out:Front0}", "$(EVG):FrontOut0" }
-{ "$(SYS){$(D)-Out:Front1}", "$(EVG):FrontOut1" }
-{ "$(SYS){$(D)-Out:Front2}", "$(EVG):FrontOut2" }
-{ "$(SYS){$(D)-Out:Front3}", "$(EVG):FrontOut3" }
+pattern { P, OBJ, DEFAULT }
+{ "$(SYS){$(D)-Out:Front0}", "$(EVG):FrontOut0", 10 }
+{ "$(SYS){$(D)-Out:Front1}", "$(EVG):FrontOut1", 10 }
+{ "$(SYS){$(D)-Out:Front2}", "$(EVG):FrontOut2", 10 }
+{ "$(SYS){$(D)-Out:Front3}", "$(EVG):FrontOut3", 10 }
 }
 
 file mrmSoftSeq.template {
