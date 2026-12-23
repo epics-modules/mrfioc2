@@ -104,26 +104,26 @@ file "evgMxc.db"
 
 file "evgOutput.db"
 {pattern
-{P, OBJ}
-{"\$(P)OutBack0",  "$(EVG):BackOut0"}
-{"\$(P)OutBack1",  "$(EVG):BackOut1"}
-{"\$(P)OutBack2",  "$(EVG):BackOut2"}
-{"\$(P)OutBack3",  "$(EVG):BackOut3"}
-{"\$(P)OutBack4",  "$(EVG):BackOut4"}
-{"\$(P)OutBack5",  "$(EVG):BackOut5"}
-{"\$(P)OutBack6",  "$(EVG):BackOut6"}
-{"\$(P)OutBack7",  "$(EVG):BackOut7"}
+{P, OBJ, DEFAULT}
+{"\$(P)OutBack0",  "$(EVG):BackOut0", 11}
+{"\$(P)OutBack1",  "$(EVG):BackOut1", 11}
+{"\$(P)OutBack2",  "$(EVG):BackOut2", 11}
+{"\$(P)OutBack3",  "$(EVG):BackOut3", 11}
+{"\$(P)OutBack4",  "$(EVG):BackOut4", 11}
+{"\$(P)OutBack5",  "$(EVG):BackOut5", 11}
+{"\$(P)OutBack6",  "$(EVG):BackOut6", 11}
+{"\$(P)OutBack7",  "$(EVG):BackOut7", 11}
 
-{"\$(P)OutRear0",  "$(EVG):RearOut0"}
-{"\$(P)OutRear1",  "$(EVG):RearOut1"}
-{"\$(P)OutRear2",  "$(EVG):RearOut2"}
-{"\$(P)OutRear3",  "$(EVG):RearOut3"}
-{"\$(P)OutRear4",  "$(EVG):RearOut4"}
-{"\$(P)OutRear5",  "$(EVG):RearOut5"}
-{"\$(P)OutRear6",  "$(EVG):RearOut6"}
-{"\$(P)OutRear7",  "$(EVG):RearOut7"}
-{"\$(P)OutRear8",  "$(EVG):RearOut8"}
-{"\$(P)OutRear9",  "$(EVG):RearOut9"}
+{"\$(P)OutRear0",  "$(EVG):RearOut0", 0}
+{"\$(P)OutRear1",  "$(EVG):RearOut1", 0}
+{"\$(P)OutRear2",  "$(EVG):RearOut2", 0}
+{"\$(P)OutRear3",  "$(EVG):RearOut3", 0}
+{"\$(P)OutRear4",  "$(EVG):RearOut4", 0}
+{"\$(P)OutRear5",  "$(EVG):RearOut5", 0}
+{"\$(P)OutRear6",  "$(EVG):RearOut6", 0}
+{"\$(P)OutRear7",  "$(EVG):RearOut7", 0}
+{"\$(P)OutRear8",  "$(EVG):RearOut8", 0}
+{"\$(P)OutRear9",  "$(EVG):RearOut9", 0}
 }
 
 file "mrmSoftSeq.template"
