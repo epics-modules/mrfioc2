@@ -13,6 +13,7 @@ record(mbbo, "$(P)Source-Sel") {
   field(EIST, "Dbus7")
   field(NIST, "High")
   field(TEST, "Low")
+  field(ELST, "Tri-state")
   field(ZRVL, "0")
   field(ONVL, "32")
   field(TWVL, "33")
@@ -24,7 +25,7 @@ record(mbbo, "$(P)Source-Sel") {
   field(EIVL, "39")
   field(NIVL, "62")
   field(TEVL, "63")
-  field(ELSV, "INVALID")
+  field(ELVL, "61")
   field(TVSV, "INVALID")
   field(TTSV, "INVALID")
   field(FTSV, "INVALID")
@@ -33,7 +34,7 @@ record(mbbo, "$(P)Source-Sel") {
   field(IVOA, "Don't drive outputs")
   field(PINI, "YES")
   field(UDF,  "0")
-  field(VAL,  "0")
+  field(VAL,  "$(DEFAULT=11)") # default is Tri-state
   field(FLNK, "$(P)Source-RB")
   info(autosaveFields_pass0, "VAL")
 }
@@ -52,6 +53,7 @@ record(mbbi, "$(P)Source-RB") {
   field(EIST, "Dbus7")
   field(NIST, "High")
   field(TEST, "Low")
+  field(ELST, "Tri-state")
   field(ZRVL, "0")
   field(ONVL, "32")
   field(TWVL, "33")
@@ -63,4 +65,5 @@ record(mbbi, "$(P)Source-RB") {
   field(EIVL, "39")
   field(NIVL, "62")
   field(TEVL, "63")
+  field(ELVL, "61")
 }
